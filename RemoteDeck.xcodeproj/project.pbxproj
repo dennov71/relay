@@ -1,0 +1,271 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00000000000000000000000A /* Shared/Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* Shared/Protocol.swift */; };
+		00000000000000000000000B /* iPhone/Connection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* iPhone/Connection.swift */; };
+		00000000000000000000000C /* iPhone/Trackpad.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* iPhone/Trackpad.swift */; };
+		00000000000000000000000D /* iPhone/RemoteDeckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* iPhone/RemoteDeckApp.swift */; };
+		000000000000000000000014 /* Shared/Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* Shared/Protocol.swift */; };
+		000000000000000000000015 /* Mac/Host.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* Mac/Host.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* Shared/Protocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Protocol.swift; sourceTree = "<group>"; };
+		000000000000000000000002 /* iPhone/Connection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhone/Connection.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* iPhone/Trackpad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhone/Trackpad.swift; sourceTree = "<group>"; };
+		000000000000000000000004 /* iPhone/RemoteDeckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhone/RemoteDeckApp.swift; sourceTree = "<group>"; };
+		000000000000000000000005 /* Mac/Host.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mac/Host.swift; sourceTree = "<group>"; };
+		000000000000000000000006 /* Relay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Relay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000007 /* Relay Host.app */ = {isa = PBXFileReference; lastKnownFileType = wrapper.application; path = "Relay Host.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		000000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* Relay.app */,
+				000000000000000000000007 /* Relay Host.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000009 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* Shared/Protocol.swift */,
+				000000000000000000000002 /* iPhone/Connection.swift */,
+				000000000000000000000003 /* iPhone/Trackpad.swift */,
+				000000000000000000000004 /* iPhone/RemoteDeckApp.swift */,
+				000000000000000000000005 /* Mac/Host.swift */,
+				000000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000013 /* Relay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000012 /* Build configuration list for PBXNativeTarget "Relay" */;
+			buildPhases = (
+				00000000000000000000000E /* Sources */,
+				00000000000000000000000F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Relay;
+			productName = Relay;
+			productReference = 000000000000000000000006 /* Relay.app */;
+			productType = "com.apple.product-type.application";
+		};
+		00000000000000000000001B /* Relay Host */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000001A /* Build configuration list for PBXNativeTarget "Relay Host" */;
+			buildPhases = (
+				000000000000000000000016 /* Sources */,
+				000000000000000000000017 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Relay Host";
+			productName = "Relay Host";
+			productReference = 000000000000000000000007 /* Relay Host.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00000000000000000000001F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = 00000000000000000000001E /* Build configuration list for PBXProject "RemoteDeck" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000009;
+			productRefGroup = 000000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000013 /* Relay */,
+				00000000000000000000001B /* Relay Host */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00000000000000000000000F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000017 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000000E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000000A /* Shared/Protocol.swift in Sources */,
+				00000000000000000000000B /* iPhone/Connection.swift in Sources */,
+				00000000000000000000000C /* iPhone/Trackpad.swift in Sources */,
+				00000000000000000000000D /* iPhone/RemoteDeckApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000016 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000014 /* Shared/Protocol.swift in Sources */,
+				000000000000000000000015 /* Mac/Host.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iPhone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.relay.ios;
+				PRODUCT_NAME = Relay;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		000000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iPhone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.relay.ios;
+				PRODUCT_NAME = Relay;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		000000000000000000000018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Mac/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.relay.host;
+				PRODUCT_NAME = "Relay Host";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Mac/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.relay.host;
+				PRODUCT_NAME = "Relay Host";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		00000000000000000000001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000001D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000012 /* Build configuration list for PBXNativeTarget "Relay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000010 /* Debug */,
+				000000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000001A /* Build configuration list for PBXNativeTarget "Relay Host" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000018 /* Debug */,
+				000000000000000000000019 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000001E /* Build configuration list for PBXProject "RemoteDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000001C /* Debug */,
+				00000000000000000000001D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 00000000000000000000001F /* Project object */;
+}
